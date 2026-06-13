@@ -1146,6 +1146,70 @@ body {
 }
 
 /* ==========================================================================
+   SECTION 7.5 — OUR ANTHEM
+   ========================================================================== */
+.anthem-section {
+  position: relative;
+  z-index: 2;
+  padding: 80px 0;
+}
+
+.anthem-card {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 45px 40px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(236, 72, 153, 0.25);
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3), 0 0 20px rgba(236, 72, 153, 0.1);
+  text-align: center;
+  transition: transform 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+.anthem-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(236, 72, 153, 0.5);
+  box-shadow: 0 20px 45px rgba(236, 72, 153, 0.2), 0 0 30px rgba(139, 92, 246, 0.15);
+}
+
+.song-title {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  color: var(--primary-pink);
+  margin-top: 10px;
+  margin-bottom: 25px;
+  text-shadow: 0 0 10px rgba(236, 72, 153, 0.4);
+}
+
+.lyrics {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.35rem;
+  line-height: 1.8;
+  color: var(--light-lavender);
+  background: rgba(255, 255, 255, 0.02);
+  border-left: 4px solid var(--primary-pink);
+  border-right: 4px solid var(--primary-pink);
+  padding: 20px;
+  margin-bottom: 25px;
+  border-radius: 8px;
+  box-shadow: inset 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+.lyrics p {
+  margin: 5px 0;
+}
+
+.anthem-message {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+}
+
+
+/* ==========================================================================
    SECTION 8 — THE THINGS MY EYES NEVER FORGET
    ========================================================================== */
 .secret-section {
@@ -1997,9 +2061,228 @@ body {
   .timeline-item:nth-child(odd) .timeline-card {
     margin-right: 0;
   }
-  .timeline-item:nth-child(even) .timeline-card {
-    margin-left: 0;
-  }
+}
+/* ==========================================================================
+   SECTION — A PROMISE FROM MY HEART
+   ========================================================================== */
+.promise-section {
+  position: relative;
+  z-index: 2;
+  padding: 80px 0;
+}
+
+.promise-card-wrapper {
+  max-width: 700px;
+  margin: 0 auto;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.promise-card-wrapper.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.promise-card {
+  padding: 40px;
+  text-align: left;
+  border: 1px solid rgba(139, 92, 246, 0.3);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4), 0 0 25px rgba(139, 92, 246, 0.15);
+  position: relative;
+  overflow: hidden;
+}
+
+.promise-typewriter-text {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  line-height: 1.9;
+  color: var(--light-lavender);
+  white-space: pre-line;
+}
+
+/* ==========================================================================
+   SECTION — OUR LITTLE LIFETIME
+   ========================================================================== */
+.lifetime-section {
+  position: relative;
+  z-index: 2;
+  padding: 80px 0;
+}
+
+/* Horizontal Progress Bar Redesign */
+.progress-horizontal-card {
+  max-width: 700px;
+  margin: 0 auto 50px auto;
+  padding: 45px 40px;
+  text-align: center;
+  border: 1px solid rgba(236, 72, 153, 0.25);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4), 0 0 25px rgba(236, 72, 153, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+.progress-percent-display {
+  font-family: var(--font-display);
+  font-size: 4.5rem;
+  font-weight: 700;
+  color: var(--soft-white);
+  line-height: 1;
+  text-shadow: 0 0 20px rgba(236, 72, 153, 0.6);
+  margin-bottom: 20px;
+}
+
+.progress-bar-wrapper {
+  margin: 30px 0;
+  width: 100%;
+}
+
+.progress-bar-track {
+  width: 100%;
+  height: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 50px;
+  overflow: hidden;
+  position: relative;
+}
+
+.progress-bar-fill {
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(90deg, #ec4899, #a855f7);
+  border-radius: 50px;
+  transition: width 2s cubic-bezier(0.25, 0.8, 0.25, 1);
+  box-shadow: 0 0 15px rgba(236, 72, 153, 0.5);
+}
+
+.progress-bar-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  letter-spacing: 1px;
+}
+
+.progress-remaining-text {
+  font-size: 1.05rem;
+  color: var(--light-lavender);
+  margin-top: 20px;
+}
+
+/* Digital Wallpaper Timer Redesign */
+.lifetime-timer-container {
+  margin-top: 60px;
+  text-align: center;
+}
+
+.digital-wallpaper-timer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  max-width: 800px;
+  margin: 40px auto 30px auto;
+}
+
+.timer-card {
+  padding: 35px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.timer-card:hover {
+  transform: translateY(-5px);
+}
+
+.timer-card.float-animation-1 { animation: floatCard1 6s infinite ease-in-out; }
+.timer-card.float-animation-2 { animation: floatCard2 7s infinite ease-in-out; }
+.timer-card.float-animation-3 { animation: floatCard3 6.5s infinite ease-in-out; }
+.timer-card.float-animation-4 { animation: floatCard4 7.5s infinite ease-in-out; }
+
+.timer-num {
+  font-family: var(--font-display);
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: var(--soft-white);
+  line-height: 1.1;
+  margin-bottom: 8px;
+}
+
+.timer-card:nth-child(odd) .timer-num {
+  text-shadow: 0 0 15px var(--primary-purple);
+}
+
+.timer-card:nth-child(even) .timer-num {
+  text-shadow: 0 0 15px var(--primary-pink);
+}
+
+.timer-label {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--text-muted);
+}
+
+.timer-footer {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.timer-since {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  color: var(--light-lavender);
+  margin-bottom: 15px;
+  text-shadow: 0 0 10px rgba(139, 92, 246, 0.3);
+}
+
+.timer-desc {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+  max-width: 550px;
+  margin: 0 auto;
+}
+
+/* Floating Animations for Timer Cards */
+@keyframes floatCard1 {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes floatCard2 {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes floatCard3 {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-7px); }
+}
+
+@keyframes floatCard4 {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-9px); }
+}
+
+.lifetime-reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.lifetime-reveal.revealed {
+  opacity: 1;
+  transform: translateY(0);
 }
 
 @media (max-width: 768px) {
@@ -2095,6 +2378,32 @@ body {
   .typewriter-message-field {
     font-size: 1.2rem;
   }
+
+  /* Promise & Lifetime Mobile Styles */
+  .promise-card {
+    padding: 25px 20px;
+  }
+  .promise-typewriter-text {
+    font-size: 1.05rem;
+    line-height: 1.75;
+  }
+  .progress-horizontal-card {
+    padding: 30px 20px;
+  }
+  .progress-percent-display {
+    font-size: 3.5rem;
+  }
+  .digital-wallpaper-timer {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    padding: 0 10px;
+  }
+  .timer-card {
+    padding: 20px 10px;
+  }
+  .timer-num {
+    font-size: 2.2rem;
+  }
 }
 
 @media (max-width: 480px) {
@@ -2117,3 +2426,277 @@ body {
     height: 180px;
   }
 }
+
+/* ==========================================================================
+   SECTION 11 — THE LAST LETTER 💜
+   ========================================================================== */
+.last-letter-section {
+  padding: 80px 0 120px;
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.last-letter-btn-container {
+  margin: 40px auto;
+  opacity: 1;
+  transition: opacity 0.8s ease;
+}
+
+.last-letter-btn-container.fade-out {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.last-letter-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(10, 5, 27, 0.95);
+  z-index: 9998;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 2.5s cubic-bezier(0.25, 0.8, 0.25, 1), visibility 2.5s ease;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+.last-letter-overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.last-letter-sorry-text {
+  font-family: var(--font-display);
+  font-size: 6rem;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: 8px;
+  opacity: 0;
+  transform: scale(0.95);
+  transition: opacity 1.5s ease, transform 1.5s ease;
+  text-shadow: 0 0 40px rgba(255, 255, 255, 0.5);
+  z-index: 10000;
+  position: absolute;
+}
+
+.last-letter-sorry-text.fade-in {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.last-letter-sorry-text.fade-out {
+  opacity: 0;
+  transform: scale(1.05);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.last-letter-card-container {
+  width: 100%;
+  max-width: 900px;
+  padding: 20px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 1.5s ease, transform 1.5s ease;
+  z-index: 9999;
+}
+
+.last-letter-card-container.fade-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.last-letter-card {
+  width: 100%;
+  padding: 50px 45px;
+  background: rgba(255, 255, 255, 0.02);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 24px;
+  position: relative;
+  box-shadow: 
+    0 15px 35px rgba(0, 0, 0, 0.6),
+    0 0 50px rgba(139, 92, 246, 0.15),
+    inset 0 0 20px rgba(255, 255, 255, 0.02);
+  text-align: left;
+}
+
+.letter-scroll-wrapper {
+  max-height: 70vh;
+  overflow-y: auto;
+  padding-right: 15px;
+}
+
+.letter-scroll-wrapper::-webkit-scrollbar {
+  width: 6px;
+}
+.letter-scroll-wrapper::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.01);
+}
+.letter-scroll-wrapper::-webkit-scrollbar-thumb {
+  background: rgba(139, 92, 246, 0.3);
+  border-radius: 10px;
+}
+.letter-scroll-wrapper::-webkit-scrollbar-thumb:hover {
+  background: rgba(236, 72, 153, 0.5);
+}
+
+.letter-salutation {
+  font-family: var(--font-handwriting);
+  font-size: 2.5rem;
+  color: var(--light-lavender);
+  margin-bottom: 25px;
+  text-shadow: 0 0 10px rgba(196, 181, 253, 0.3);
+}
+
+.last-letter-content {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  line-height: 2;
+  color: rgba(248, 250, 252, 0.95);
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.1);
+  white-space: pre-wrap;
+}
+
+.last-letter-content p {
+  margin-bottom: 20px;
+}
+
+.last-letter-ending {
+  margin-top: 40px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  padding-top: 30px;
+  opacity: 0;
+  transition: opacity 2s ease;
+}
+
+.last-letter-ending.fade-in {
+  opacity: 1;
+}
+
+.ending-take-care {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--soft-white);
+  margin-bottom: 10px;
+  font-weight: 500;
+  text-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+}
+
+.ending-signature {
+  font-family: var(--font-handwriting);
+  font-size: 2.2rem;
+  color: var(--primary-pink);
+  margin-bottom: 40px;
+  text-shadow: 0 0 15px rgba(236, 72, 153, 0.3);
+}
+
+.ending-thanks {
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-align: center;
+  margin-top: 20px;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 1.5s ease, transform 1.5s ease;
+}
+
+.ending-thanks.fade-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Floating particles in overlay */
+.last-letter-particles-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.last-letter-particle {
+  position: absolute;
+  background: radial-gradient(circle, rgba(255,255,255,0.8) 0%, rgba(255,255,255,0) 70%);
+  border-radius: 50%;
+  pointer-events: none;
+  opacity: 0;
+  animation: floatLastLetterParticle 12s linear infinite;
+}
+
+@keyframes floatLastLetterParticle {
+  0% {
+    transform: translateY(105vh) translateX(0) scale(0.5);
+    opacity: 0;
+  }
+  15% {
+    opacity: var(--max-opacity, 0.3);
+  }
+  85% {
+    opacity: var(--max-opacity, 0.3);
+  }
+  100% {
+    transform: translateY(-10vh) translateX(var(--move-x, 50px)) scale(1.2);
+    opacity: 0;
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .last-letter-sorry-text {
+    font-size: 4rem;
+    letter-spacing: 4px;
+  }
+  .last-letter-card {
+    padding: 30px 20px;
+  }
+  .last-letter-content {
+    font-size: 1.1rem;
+    line-height: 1.8;
+  }
+  .letter-salutation {
+    font-size: 2rem;
+  }
+  .ending-take-care {
+    font-size: 1.25rem;
+  }
+  .ending-signature {
+    font-size: 1.8rem;
+  }
+}
+
+.last-letter-close {
+  position: absolute;
+  top: 25px;
+  right: 25px;
+  background: none;
+  border: none;
+  color: rgba(248, 250, 252, 0.6);
+  font-size: 2.2rem;
+  cursor: pointer;
+  z-index: 10;
+  transition: color 0.3s ease, transform 0.3s ease;
+  line-height: 1;
+}
+
+.last-letter-close:hover {
+  color: var(--primary-pink, #ec4899);
+  transform: scale(1.15);
+}
+

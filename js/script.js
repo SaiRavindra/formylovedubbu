@@ -4,7 +4,7 @@
 
 // Configurable Settings
 const CONFIG = {
-  secretPassword: "hereaaaapassworddsssssss", // Password to unlock the secret letter
+  secretPassword: "dubbu", // Password to unlock the secret letter
   typingSpeed: 50,           // Speed of typewriter effect in ms
   starCount: 150,            // Number of stars on canvas
   shootingStarInterval: 6000 // Interval for shooting stars in ms
@@ -12,31 +12,32 @@ const CONFIG = {
 
 // Data Arrays
 const TIMELINE_DATA = [
+    {
+    date: "1-11-2020",
+    title: "Proposal Day ❤️",
+    desc: "Dubbu aa rooju nenu na daaggara unna feeling ani kalipi edina kani unte dubbu tho leda only ni memories tho ani decide ani prospose chesa ammma cant forget it amma"
+  },
   {
     date: "30-03-2021",
     title: "First Hug 🤗",
-    desc: "The moment the world stood still and I felt the warmth of your embrace for the very first time. Everything felt safe, quiet, and perfect. I knew right then that you were someone incredibly special."
+    desc: "first time amma oka body oka body kalliste edo teliyalli feeeling chuttu ni fragance and  aura best feeling for me always amma"
   },
-  {
-    date: "11-04-2021",
-    title: "Proposal Day ❤️",
-    desc: "Gathering all my courage to ask you to walk this path with me. When you smiled and said yes, my heart felt fuller and happier than it ever had before. The day my universe aligned."
-  },
+
   {
     date: "03-05-2021",
     title: "First Kiss 💋",
-    desc: "A sweet, unforgettable moment that sent sparks flying. It was the softest touch under the golden twilight, sealing a silent promise that our hearts were bound together."
+    desc: " Dubbbu ni lips ni chudame chala baga untayi enka ee rooju manam kisss dubbbbu assaalu aroju i was unable to talk amma ni sweetness na body antha poyindi amma"
   },
   {
-    date: "18-05-2021",
-    title: "First Movie 🎬",
-    desc: "Sitting next to you in the dim lights of the theater, sharing popcorn, and barely watching the screen because I couldn't look away from your beautiful profile. Your hand in mine felt like home."
-  },
-  {
-    date: "21-06-2021",
+    date: "1-06-2021",
     title: "Ice Cream Date 🍦",
-    desc: "Laughing at how quickly our ice cream melted in the summer breeze. Sharing flavors, walking hand-in-hand, and realizing how simple, everyday moments become absolute magic with you."
+    desc: "Dubbu nenu munde ice cream tinne vanni edo ala unda that day ... nitho tinnaa abbaaa chinna chinna things amma   nitho cheste chalu chala special and memorable "
   }
+  // {
+  //   date: "18-05-2022",
+  //   title: "First Movie 🎬",
+  //   desc: ""
+  // }
 ];
 
 const REASONS_DATA = [
@@ -105,57 +106,56 @@ const HER_GALLERY_DATA = [
 ];
 
 const TOGETHER_GALLERY_DATA = [
-  { src: "assets/together/IMG-20221011-WA0005.jpg", caption: "Stargazing on the hill 🌌" },
-  { src: "assets/together/IMG-20221031-WA0013.jpg", caption: "Shared journeys, shared dreams 🚂" },
-  { src: "assets/together/IMG-20221031-WA0016.jpg", caption: "Under one umbrella in the rain ☔" },
-  { src: "assets/together/IMG_20221025_120135_0169.jpg", caption: "Cozy fireside evenings 🔥" }
+  
+  { src: "assets/together/IMG-20221031-WA0013.jpg", caption: "" },
+  { src: "assets/together/IMG-20221031-WA0016.jpg", caption: "" },
+  { src: "assets/together/IMG_20221025_120135_0169.jpg", caption: "" },
+  { src: "assets/together/IMG-20221011-WA0005.jpg", caption: "" }
 ];
 
+//"Nuvvu ila navvinappudu, naa day automatic ga better aipothundi."
+
+//
 const POLAROID_WALL_DATA = [
   {
     src: "assets/snapss/Snapchat-1029874284.mp4",
     mode: "😊 Blushing Mode",
-    caption: "Nuvvu ila navvinappudu, naa day automatic ga better aipothundi."
+    caption: "nuvvu ela manchi filter ni cute ni bagachupinche filter select cheste an heart ki chala problem"
   },
   {
     src: "assets/snapss/Snapchat-1205741699.mp4",
-    mode: "😂 Comedy Mode",
-    caption: "Ee pic choosina prathi sari nenu malli navvuthane untanu."
+    mode: " Dance Mode",
+    caption: "Assalu ela ammaaa ee snap ki rewatch valuee matram infinity dubbuuu"
   },
   {
     src: "assets/snapss/Snapchat-1232599264.mp4",
-    mode: "🧸 Baby Mode",
-    caption: "Idi choosthe cute ane padam kuda saripodhu."
+    mode: "🧸 Brushing  Mode",
+    caption: "nenu pakka ala brush epiyali amma"
   },
   {
     src: "assets/snapss/Snapchat-1277626689.mp4",
-    mode: "😊 Blushing Mode",
-    caption: "Nuvvu ila navvinappudu, naa day automatic ga better aipothundi."
+    mode: "😊 Study Mode",
+    caption: "you can always do it amma."
   },
   {
     src: "assets/snapss/Snapchat-1415109438.mp4",
     mode: "😂 Comedy Mode",
-    caption: "Ee pic choosina prathi sari nenu malli navvuthane untanu."
+    caption: "Ee snap choosina prathi sari nenu malli navvuthane untanu assalu emian dailouge aa amma super aassaluu u make everyone smile amma"
   },
   {
     src: "assets/snapss/Snapchat-386131056.mp4",
-    mode: "🧸 Baby Mode",
-    caption: "Idi choosthe cute ane padam kuda saripodhu."
+    mode: "🧸 cat beat",
+    caption: "emi chedam cheppu amma aa cat niiii?"
   },
   {
     src: "assets/snapss/Snapchat-777480197.mp4",
-    mode: "😊 Blushing Mode",
-    caption: "Nuvvu ila navvinappudu, naa day automatic ga better aipothundi."
-  },
-  {
-    src: "assets/snapss/Snapchat-879657749.mp4",
-    mode: "😂 Comedy Mode",
-    caption: "Ee pic choosina prathi sari nenu malli navvuthane untanu."
+    mode: "😊 Eating Mode",
+    caption: "Nuvvu ela cute ga adigite tinindi kuda arigipotundi amma"
   },
   {
     src: "assets/snapss/Snapchat-924087384.mp4",
-    mode: "🧸 Baby Mode",
-    caption: "Idi choosthe cute ane padam kuda saripodhu."
+    mode: "Eye lashes",
+    caption: "chala baga unnayi amma dubbubbu"
   }
 ];
 
@@ -164,6 +164,8 @@ const state = {
   loaderHidden: false,
   heroTyped: false,
   unsaidTyped: false,
+  promiseTyped: false,
+  lifetimeAnimated: false,
   finalTyped: false,
   polaroidRotations: []
 };
@@ -195,6 +197,8 @@ window.addEventListener('load', () => {
   initPasscodeForm();
   initScrollEffects();
   initNavigation();
+  initRelationshipCounter();
+  initLastLetter();
 });
 
 /* ==========================================================================
@@ -796,6 +800,22 @@ function initScrollEffects() {
           spawnHearts(10);
         }
 
+        if (target.id === 'promise' && !state.promiseTyped) {
+          state.promiseTyped = true;
+          const msg = document.getElementById('promise-source-text').textContent.trim();
+          typeWriter('typewriter-promise-text', msg, 20);
+          spawnHearts(15);
+        }
+
+        if (target.id === 'lifetime' && !state.lifetimeAnimated) {
+          state.lifetimeAnimated = true;
+          const fillBar = document.getElementById('progress-bar-fill');
+          if (fillBar) {
+            fillBar.style.width = '21%';
+          }
+          spawnHearts(15);
+        }
+
         if (target.id === 'final' && !state.finalTyped) {
           state.finalTyped = true;
           typeWriter('typewriter-final-1', 'Thank you for every memory.', CONFIG.typingSpeed, () => {
@@ -810,13 +830,19 @@ function initScrollEffects() {
   }, observerOptions);
 
   // Register elements to observer
-  document.querySelectorAll('.timeline-reveal, .reason-reveal, .gallery-reveal, .future-card').forEach(el => {
+  document.querySelectorAll('.timeline-reveal, .reason-reveal, .gallery-reveal, .future-card, .promise-reveal, .lifetime-reveal').forEach(el => {
     observer.observe(el);
   });
   
   // Sections themselves registered for text triggering
   const letterSection = document.getElementById('letter-day');
   if (letterSection) observer.observe(letterSection);
+
+  const promiseSection = document.getElementById('promise');
+  if (promiseSection) observer.observe(promiseSection);
+
+  const lifetimeSection = document.getElementById('lifetime');
+  if (lifetimeSection) observer.observe(lifetimeSection);
 
   const finalSection = document.getElementById('final');
   if (finalSection) observer.observe(finalSection);
@@ -954,3 +980,301 @@ document.addEventListener('click', (e) => {
   container.appendChild(heart);
   setTimeout(() => heart.remove(), duration * 1000);
 });
+
+/* ==========================================================================
+   DYNAMIC RELATIONSHIP COUNTER
+   ========================================================================== */
+function initRelationshipCounter() {
+  const startDate = new Date('2020-11-01T00:00:00');
+  
+  const daysEl = document.getElementById('counter-days');
+  const hoursEl = document.getElementById('counter-hours');
+  const minutesEl = document.getElementById('counter-minutes');
+  const secondsEl = document.getElementById('counter-seconds');
+
+  if (!daysEl || !hoursEl || !minutesEl || !secondsEl) return;
+
+  function update() {
+    const now = new Date();
+    const diffMs = now - startDate;
+
+    const days = Math.floor(diffMs / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((diffMs % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const minutes = Math.floor((diffMs % (1000 * 60 * 60)) / (1000 * 60));
+    const seconds = Math.floor((diffMs % (1000 * 60)) / 1000);
+
+    // Padding values for display
+    daysEl.textContent = String(days).padStart(2, '0');
+    hoursEl.textContent = String(hours).padStart(2, '0');
+    minutesEl.textContent = String(minutes).padStart(2, '0');
+    secondsEl.textContent = String(seconds).padStart(2, '0');
+  }
+
+  // Initial call and set interval
+  update();
+  setInterval(update, 1000);
+}
+
+/* ==========================================================================
+   SECTION 11 — THE LAST LETTER 💜
+   ========================================================================== */
+const LAST_LETTER_TEXT = `Sorry.
+
+Tappu antha naa valle ani anipisthundi. Naa mistakes valla nee life ila ayindemo ani nenu chala sarlu alochisthanu.
+
+Nijam cheppali ante, nenu emi chesina konni vishayalu marchipincha lekapovachu. Nuvvu malli adhe nammakam pettukune la cheyalekapovachu. Adhi alochinchina prathi sari naaku chala baadha vesthundi.
+
+Nenu love lo perfect kaadhu amma. Nenu mistakes chesa. Kaani oka vishayam maatram nijam... naa prema lo lopalu unna, naa manasulo prema matram nijame.
+
+Nuvvu baadha padithe, edusthe, naaku kuda baadha vesthundi. Nuvvu okay ga levu ani teliste, naa manasu kuda prashanthanga undadhu.
+
+Nenu konni sarlu "Inka entha sepu call lo untam?" ani adiganu. Adhi maatladalani lekapovadam kaadhu. Konni sarlu ekkuva alochinchi nuvvu malli baadha padakudadhu ani anipinchi adiganu.
+
+Nenu ninnu chala preminchanu amma.
+
+Nuvvu okasari annavu – "Evaru naaku prema sariga ivvaledu" ani.
+
+Nenu maatram, evaru ivvaledu ani nuvvu anukokudadhu ani try chesa. Endhukante ee vishayalu nuvvu andhariki cheppaledhu... naaku cheppavu.
+
+Kaani nenu nee manasuki kavalsina antha comfort ivvalekapoyanu ani anipisthundi. Adhi naa biggest regret.
+
+Nee antha hardworking person ni, nee antha loving nature ni, nee antha care chese manishini nenu ekkada chudaledu amma.
+
+Assalu God ane vadu unte, nee kashtaniki, nee manchi manasuki, nee prema ki tappakunda oka andamaina ending rasuntadu ani nenu nammutanu.
+
+Appati varaku oka request...
+
+Hope ni vadulukoku.
+
+Nee health ni jagrathaga chusuko.
+
+Nee meedha konchem prema pettu.
+
+Endhukante 18-12-2004 roju ee prapancham ki chala manchi manasu vachindi.
+
+And aa manasu navvuthu undali.
+
+Sorry amma.
+
+Idhe naa last sorry. 💜`;
+
+function initLastLetter() {
+  const triggerBtn = document.getElementById('trigger-last-letter-btn');
+  const btnContainer = document.getElementById('last-letter-btn-container');
+  const overlay = document.getElementById('last-letter-overlay');
+  const sorryText = document.getElementById('last-letter-sorry-text');
+  const cardContainer = document.getElementById('last-letter-card-container');
+  const typewriterContent = document.getElementById('typewriter-last-letter');
+  const scrollWrapper = document.querySelector('.letter-scroll-wrapper');
+  const endingContainer = document.getElementById('last-letter-ending');
+  const endingThanks = document.getElementById('ending-thanks-text');
+  const closeBtn = document.getElementById('btn-last-letter-close');
+
+  if (!triggerBtn) return;
+
+  let typewriterTimeout = null;
+  let sorryFadeInTimeout = null;
+  let sorryPauseTimeout = null;
+  let sorryFadeOutTimeout = null;
+  let endingShowTimeout = null;
+  let endingThanksTimeout = null;
+  let endingScrollTimeout = null;
+  let particleInterval = null;
+
+  triggerBtn.addEventListener('click', () => {
+    // 1. Hide the trigger button
+    btnContainer.classList.add('fade-out');
+    
+    // 2. Lower background music volume slightly (safely searching for audio elements)
+    const allAudios = document.querySelectorAll('audio');
+    allAudios.forEach(audio => {
+      audio.volume = audio.volume ? audio.volume * 0.4 : 0.2;
+    });
+    if (window.backgroundMusic && typeof window.backgroundMusic.volume !== 'undefined') {
+      window.backgroundMusic.volume = 0.2;
+    }
+    
+    // 3. Activate the overlay (slow darken)
+    overlay.style.display = 'flex';
+    overlay.offsetHeight; // force reflow
+    overlay.classList.add('active');
+    
+    // Start generating particles
+    startOverlayParticles();
+    
+    // 4. Fade in "Sorry." text
+    sorryFadeInTimeout = setTimeout(() => {
+      sorryText.style.display = 'block';
+      sorryText.offsetHeight; // reflow
+      sorryText.classList.add('fade-in');
+      
+      // Pause for 2 seconds
+      sorryPauseTimeout = setTimeout(() => {
+        sorryText.classList.remove('fade-in');
+        sorryText.classList.add('fade-out');
+        
+        sorryFadeOutTimeout = setTimeout(() => {
+          sorryText.style.display = 'none';
+          
+          // Fade in the letter card container
+          cardContainer.style.display = 'block';
+          cardContainer.offsetHeight; // reflow
+          cardContainer.classList.add('fade-in');
+          
+          // Start typewriter animation
+          startLetterTypewriter();
+        }, 1200); // wait for fade-out to complete
+      }, 2500);
+    }, 1500);
+  });
+
+  if (closeBtn) {
+    closeBtn.addEventListener('click', () => {
+      // Clear all active timeouts & intervals
+      if (typewriterTimeout) clearTimeout(typewriterTimeout);
+      if (sorryFadeInTimeout) clearTimeout(sorryFadeInTimeout);
+      if (sorryPauseTimeout) clearTimeout(sorryPauseTimeout);
+      if (sorryFadeOutTimeout) clearTimeout(sorryFadeOutTimeout);
+      if (endingShowTimeout) clearTimeout(endingShowTimeout);
+      if (endingThanksTimeout) clearTimeout(endingThanksTimeout);
+      if (endingScrollTimeout) clearTimeout(endingScrollTimeout);
+      if (particleInterval) clearInterval(particleInterval);
+
+      // Hide overlay
+      overlay.classList.remove('active');
+      setTimeout(() => {
+        overlay.style.display = 'none';
+        
+        // Reset styles and text content
+        sorryText.style.display = 'none';
+        sorryText.classList.remove('fade-in', 'fade-out');
+        cardContainer.style.display = 'none';
+        cardContainer.classList.remove('fade-in');
+        endingContainer.style.display = 'none';
+        endingContainer.classList.remove('fade-in');
+        endingThanks.classList.remove('fade-in');
+        typewriterContent.innerHTML = '';
+        
+        // Clear particles
+        const particlesContainer = document.getElementById('last-letter-particles');
+        if (particlesContainer) {
+          particlesContainer.innerHTML = '';
+        }
+      }, 500);
+
+      // Bring trigger button back
+      btnContainer.classList.remove('fade-out');
+
+      // Restore music volume
+      const allAudios = document.querySelectorAll('audio');
+      allAudios.forEach(audio => {
+        audio.volume = 1.0;
+      });
+      if (window.backgroundMusic && typeof window.backgroundMusic.volume !== 'undefined') {
+        window.backgroundMusic.volume = 1.0;
+      }
+    });
+  }
+
+  function startOverlayParticles() {
+    const container = document.getElementById('last-letter-particles');
+    if (!container) return;
+    
+    particleInterval = setInterval(() => {
+      if (!overlay.classList.contains('active')) {
+        clearInterval(particleInterval);
+        return;
+      }
+      
+      const particle = document.createElement('div');
+      particle.className = 'last-letter-particle';
+      
+      const size = Math.random() * 8 + 4;
+      const left = Math.random() * 100;
+      const moveX = Math.random() * 100 - 50;
+      const delay = Math.random() * 2;
+      const duration = Math.random() * 6 + 8;
+      const maxOpacity = Math.random() * 0.4 + 0.1;
+      
+      particle.style.width = `${size}px`;
+      particle.style.height = `${size}px`;
+      particle.style.left = `${left}%`;
+      particle.style.animationDuration = `${duration}s`;
+      particle.style.animationDelay = `${delay}s`;
+      particle.style.setProperty('--move-x', `${moveX}px`);
+      particle.style.setProperty('--max-opacity', maxOpacity);
+      
+      const colors = [
+        'rgba(139, 92, 246, 0.6)', // purple
+        'rgba(236, 72, 153, 0.6)', // pink
+        'rgba(255, 255, 255, 0.8)'  // white
+      ];
+      const color = colors[Math.floor(Math.random() * colors.length)];
+      particle.style.background = `radial-gradient(circle, ${color} 0%, rgba(255,255,255,0) 70%)`;
+      
+      container.appendChild(particle);
+      
+      setTimeout(() => {
+        particle.remove();
+      }, (duration + delay) * 1000);
+    }, 400);
+  }
+
+  function startLetterTypewriter() {
+    let index = 0;
+    const text = LAST_LETTER_TEXT;
+    const speed = 25;
+    
+    typewriterContent.innerHTML = '';
+    
+    function type() {
+      if (index < text.length) {
+        const char = text.charAt(index);
+        
+        if (char === '\n') {
+          typewriterContent.innerHTML += '<br>';
+        } else {
+          typewriterContent.innerHTML += char;
+        }
+        
+        index++;
+        
+        if (scrollWrapper) {
+          scrollWrapper.scrollTop = scrollWrapper.scrollHeight;
+        }
+        
+        typewriterTimeout = setTimeout(type, speed);
+      } else {
+        // Typewriter finished
+        endingShowTimeout = setTimeout(() => {
+          endingContainer.style.display = 'block';
+          endingContainer.offsetHeight; // reflow
+          endingContainer.classList.add('fade-in');
+          
+          if (scrollWrapper) {
+            scrollWrapper.scrollTo({
+              top: scrollWrapper.scrollHeight,
+              behavior: 'smooth'
+            });
+          }
+          
+          endingThanksTimeout = setTimeout(() => {
+            endingThanks.classList.add('fade-in');
+            
+            if (scrollWrapper) {
+              endingScrollTimeout = setTimeout(() => {
+                scrollWrapper.scrollTo({
+                  top: scrollWrapper.scrollHeight,
+                  behavior: 'smooth'
+                });
+              }, 500);
+            }
+          }, 1500);
+        }, 2000);
+      }
+    }
+    
+    type();
+  }
+}
+
