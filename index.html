@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Memory Universe ✨ You & Me</title>
+  <meta name="description" content="A beautiful journey through our story, moments, and future dreams. Dedicated to you.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;600;700;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- LOADING SCREEN -->
+  <div id="loader" class="loader-container">
+    <div class="loader-content">
+      <div class="heart-loader">
+        <svg viewBox="0 0 32 29.6" class="beating-heart">
+          <path d="M23.6,0c-3.4,0-6.3,2.7-7.6,5.6C14.7,2.7,11.8,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.4,9.5,11.9,16,21.2
+            c6.1-9.3,16-12.1,16-21.2C32,3.8,28.2,0,23.6,0z"/>
+        </svg>
+      </div>
+      <h1 class="loader-title">You & Me</h1>
+      <p class="loader-subtitle">Loading our universe...</p>
+    </div>
+  </div>
+
+  <!-- STARRY CANVAS BACKGROUND -->
+  <canvas id="stars-canvas"></canvas>
+
+  <!-- SCROLL PROGRESS INDICATOR -->
+  <div class="scroll-progress-container">
+    <div id="scroll-progress" class="scroll-progress-bar"></div>
+  </div>
+
+  <!-- FLOATING HEARTS LAYER -->
+  <div id="hearts-container" class="hearts-container"></div>
+
+  <!-- NAVIGATION -->
+  <nav class="nav-bar">
+    <div class="nav-logo">You & Me ✨</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#memory-board">Board</a></li>
+      <li><a href="#timeline">Timeline</a></li>
+      <li><a href="#reasons">50 Reasons</a></li>
+      <li><a href="#her-gallery">Her Gallery</a></li>
+      <li><a href="#together-gallery">Our Gallery</a></li>
+      <li><a href="#letter-day">Unsaid Words</a></li>
+      <li><a href="#secret-letter">Memories 💜</a></li>
+      <li><a href="#future">Future</a></li>
+    </ul>
+    <div class="nav-mobile-btn" id="nav-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- SECTION 1 — HERO / LANDING PAGE -->
+  <section id="hero" class="hero-section">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="glowing-orb purple-orb"></div>
+      <div class="glowing-orb pink-orb"></div>
+      <h1 class="hero-title"><span id="typewriter-hero"></span></h1>
+      <p class="hero-subtitle">A collection of moments that made my life better.</p>
+      <a href="#memory-board" class="btn btn-hero scroll-link">
+        Enter Our Story <span class="heart-btn-icon">❤️</span>
+      </a>
+    </div>
+    <div class="scroll-down-arrow">
+      <a href="#memory-board" class="scroll-link">
+        <svg viewBox="0 0 24 24" width="24" height="24">
+          <path fill="currentColor" d="M7.41,8.59L12,13.17l4.59-4.58L18,10l-6,6l-6,-6L7.41,8.59z"/>
+        </svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- SECTION 2 — INTERACTIVE MEMORY BOARD -->
+  <section id="memory-board" class="board-section">
+    <div class="board-container">
+      <div class="board-header">
+        <h2 class="board-title">Interactive Memory Board</h2>
+        <p class="board-subtitle">A board full of doodles, thoughts, and memories. Click any item to explore.</p>
+      </div>
+      
+      <!-- Handmade Board Canvas / Visual -->
+      <div class="board-canvas" id="board-canvas-wrapper">
+        <!-- Textures & Doodles (using CSS Backgrounds and SVGs) -->
+        <div class="board-doodle board-doodle-stars">✨</div>
+        <div class="board-doodle board-doodle-heart-1">❤️</div>
+        <div class="board-doodle board-doodle-heart-2">💖</div>
+        <div class="board-doodle board-doodle-infinite">∞</div>
+        <div class="board-doodle board-doodle-darrow">➔</div>
+        
+        <div class="board-center-text">You & Me</div>
+
+        <!-- Interactive Board Elements -->
+        <div class="board-item-pin board-item-camera" id="board-camera" data-target="#her-gallery">
+          <div class="board-icon">📷</div>
+          <span class="board-label">Our Photos</span>
+        </div>
+
+        <div class="board-item-pin board-item-music" id="board-music">
+          <div class="board-icon">🎵</div>
+          <span class="board-label">Our Song</span>
+        </div>
+
+        <div class="board-item-pin board-item-heart" id="board-heart">
+          <div class="board-icon">❤️</div>
+          <span class="board-label">Love Note</span>
+        </div>
+
+        <div class="board-item-pin board-item-infinity" id="board-infinity">
+          <div class="board-icon">∞</div>
+          <span class="board-label">Our Future</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3 — MEMORY TIMELINE -->
+  <section id="timeline" class="timeline-section">
+    <div class="section-container">
+      <h2 class="section-title">Memory Timeline</h2>
+      <p class="section-subtitle">A vertical chronicle of dates that changed our lives forever.</p>
+      
+      <div class="timeline-wrapper">
+        <div class="timeline-line"></div>
+        <!-- Renders dynamically from JS for easy future editing, with a fallback static outline for SEO/No-JS -->
+        <div class="timeline-container" id="timeline-container">
+          <!-- Dynamic cards will be generated here -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4 — 50 REASONS I LOVE YOU -->
+  <section id="reasons" class="reasons-section">
+    <div class="section-container">
+      <h2 class="section-title">50 Reasons I Love You</h2>
+      <p class="section-subtitle">A collection of fifty little details that make me fall for you every single day.</p>
+      
+      <div class="reasons-grid-wrapper">
+        <div class="reasons-grid" id="reasons-grid">
+          <!-- Flip cards generated dynamically via JS to keep HTML clean -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5 — HER GALLERY -->
+  <section id="her-gallery" class="gallery-section her-gallery-section">
+    <div class="section-container">
+      <h2 class="section-title">Her Beautiful Moments ❤️</h2>
+      <p class="section-subtitle">A dedication to my favorite view in the universe.</p>
+      
+      <div class="gallery-masonry" id="her-masonry">
+        <!-- Dynamic Masonry items filled via JS from her-photos -->
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6 — TOGETHER GALLERY -->
+  <section id="together-gallery" class="gallery-section together-gallery-section">
+    <div class="section-container">
+      <h2 class="section-title">Our Memories Together 📸</h2>
+      <p class="section-subtitle">Moments we froze in time, captured side by side.</p>
+      
+      <!-- Controls -->
+      <div class="gallery-controls">
+        <button id="view-polaroid" class="btn btn-control active">Polaroid Stack 💫</button>
+        <button id="view-grid" class="btn btn-control">Grid View 🎛️</button>
+      </div>
+
+      <!-- Polaroid Container / Grid View Container -->
+      <div class="together-gallery-wrapper polaroid-view" id="together-wrapper">
+        <!-- Dynamic polaroid or grid items filled via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 7 — WHAT I COULDN'T SAY THAT DAY -->
+  <section id="letter-day" class="unsaid-section">
+    <div class="section-container">
+      <h2 class="section-title">What I Couldn't Say That Day</h2>
+      
+      <div class="unsaid-card-wrapper">
+        <div class="glass-card unsaid-card">
+          <div class="card-glow-pink"></div>
+          <div class="unsaid-content">
+            <p class="unsaid-intro">
+              When you told me how happy you are with us, I replied with only "I love you."
+            </p>
+            <p class="unsaid-intro">
+              But I wanted to say much more.
+            </p>
+            <p class="unsaid-intro">
+              I was interrupted and couldn't continue.
+            </p>
+            <p class="unsaid-intro">
+              So I made this website to tell you everything I couldn't say in that moment...
+            </p>
+            
+            <div class="divider"></div>
+            
+            <!-- EDITABLE PERSONAL MESSAGE BLOCK -->
+            <div class="personal-message-block">
+              <p class="typewriter-message-field" id="typewriter-message-text">
+                <!-- Spawns typewriter animation on visibility -->
+              </p>
+              <!-- CLEARLY MARKED EDITABLE TEXT BLOCK FOR THE USER IN THE HTML -->
+              <!-- USER NOTE: Edit the text inside the div below to customize your deep personal letter! -->
+              <div id="user-custom-message" style="display: none;">
+                Every single second with you feels like a gift. When we talk, the world quietens down, and everything suddenly makes perfect sense. I wanted to tell you that you are my home, my anchor, and my sweetest dream. You support me when I stumble, laugh at my silly jokes, and inspire me to be a better person. I promise to hold your hand through every chapter of this story, shielding you from any storm, and celebrating every small victory. I love you more than words can express, and I'll keep showing it to you, day after day, year after year. Forever is a long time, but I want to spend it all with you.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 8 — THE THINGS MY EYES NEVER FORGET (SECRET MEMORY BOX) -->
+  <section id="secret-letter" class="secret-section">
+    <div class="section-container">
+      <h2 class="section-title">The Things My Eyes Never Forget 💜</h2>
+      <p class="section-subtitle">Nenu kallanu moosina, naaku bad ga unna, ee chinna chinna gnapakalu nannu vetukuntu vacchi malli navvistayi. 💜</p>
+      
+      <div class="secret-card-wrapper" id="secret-card-wrapper">
+        <div class="glass-card secret-lock-card" id="secret-lock-card">
+          <div class="lock-icon">🔒</div>
+          <h3 class="lock-title">Ee chinna prapancham ni unlock cheyadaniki password enti? 🔐</h3>
+          
+          <form id="passcode-form" class="passcode-form">
+            <div class="input-group">
+              <input type="password" id="passcode-input" class="passcode-input" placeholder="Mana secret answer..." required>
+              <button type="submit" class="btn btn-submit">Unlock Memories 💜</button>
+            </div>
+            <p class="error-msg" id="passcode-error">That's not the secret answer, try again! 💔</p>
+          </form>
+        </div>
+      </div>
+
+      <!-- Unlocked Container (Initially Hidden) -->
+      <div id="memory-box-unlocked" class="memory-box-unlocked" style="display: none;">
+        <!-- Sparkles Container -->
+        <div class="sparkles-container" id="unlocked-sparkles"></div>
+        
+        <!-- Typewriter Card -->
+        <div class="glass-card typewriter-card" id="memory-typewriter-card" style="opacity: 0;">
+          <p id="memory-typewriter-text" class="typewriter-message-field"></p>
+        </div>
+        
+        <!-- Polaroid Wall Board -->
+        <div id="polaroid-wall-board" class="polaroid-wall-board" style="opacity: 0; display: none;">
+          <div class="polaroid-board-header">
+            <h3>Secret Memory Board 📌</h3>
+          </div>
+          <div class="polaroid-grid" id="polaroid-grid">
+            <!-- Dynamic Polaroids go here -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 9 — FUTURE TOGETHER -->
+  <!-- <section id="future" class="future-section">
+    <div class="section-container">
+      <h2 class="section-title">Our Future Together</h2>
+      <p class="section-subtitle">A list of dreams I cannot wait to build with you.</p>
+      
+      <div class="future-grid">
+        <div class="future-card">
+          <div class="future-icon">🏖️</div>
+          <h3 class="future-card-title">Beach Trip</h3>
+          <p class="future-card-desc">Walking hand-in-hand along the shoreline, watching the sun dip into the ocean, and listening to the waves crash under the twilight sky.</p>
+        </div>
+        <div class="future-card">
+          <div class="future-icon">🎥</div>
+          <h3 class="future-card-title">Movie Night</h3>
+          <p class="future-card-desc">Curled up in a fortress of blankets, eating endless popcorn, and debating over which movie to watch until we fall asleep.</p>
+        </div>
+        <div class="future-card">
+          <div class="future-icon">🍦</div>
+          <h3 class="future-card-title">Ice Cream Date Again</h3>
+          <p class="future-card-desc">Revisiting our favorite sweet spots, stealing bites of each other's flavors, and laughing at melting cones on warm summer nights.</p>
+        </div>
+        <div class="future-card">
+          <div class="future-icon">📸</div>
+          <h3 class="future-card-title">More Memories</h3>
+          <p class="future-card-desc">Filling up photo albums, making random stops on road trips, and capturing smiles that tell our story better than any words can.</p>
+        </div>
+        <div class="future-card">
+          <div class="future-icon">❤️</div>
+          <h3 class="future-card-title">Growing Together</h3>
+          <p class="future-card-desc">Supporting each other through milestones, building our own little world, and growing stronger side by side with every passing year.</p>
+        </div>
+      </div>
+    </div>
+  </section> -->
+  <section id="future" class="future-section">
+  <div class="section-container">
+    
+    <h2 class="section-title">Our Future Together ❤️</h2>
+    
+    <p class="section-subtitle">
+      A few dreams I hope we get to turn into beautiful memories together.
+    </p>
+
+    <div class="future-grid">
+
+      <!-- Disneyland -->
+      <div class="future-card">
+        <div class="future-icon">🏰</div>
+        <h3 class="future-card-title">Disneyland Adventure</h3>
+        <p class="future-card-desc">
+          Getting lost in a world of magic, taking endless pictures together,
+          enjoying every ride, sharing laughs, and creating memories that feel
+          like they belong in our own fairy tale.
+        </p>
+      </div>
+
+      <!-- Growing Together -->
+      <div class="future-card">
+        <div class="future-icon">❤️</div>
+        <h3 class="future-card-title">Growing Together</h3>
+        <p class="future-card-desc">
+          No matter where life takes us, I want us to keep growing, learning,
+          supporting each other, and becoming better versions of ourselves
+          while walking side by side through every chapter of life.
+        </p>
+      </div>
+
+      <!-- More Memories -->
+      <div class="future-card">
+        <div class="future-icon">📸</div>
+        <h3 class="future-card-title">More Memories</h3>
+        <p class="future-card-desc">
+          From random late-night conversations to spontaneous adventures,
+          I want to fill our lives with countless moments, photographs,
+          laughter, and memories that we'll cherish forever.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- SECTION 10 — FINAL PAGE -->
+  <section id="final" class="final-section">
+    <div class="final-content">
+      <h1 class="final-heading">You <span class="heart-pulse">❤️</span> Me</h1>
+      <div class="final-typewriter-container">
+        <p id="typewriter-final-1" class="final-sub"></p>
+        <p id="typewriter-final-2" class="final-sub highlight"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODALS -->
+
+  <!-- MUSIC OVERLAY MODAL (From Memory Board) -->
+  <div id="music-modal" class="modal-overlay">
+    <div class="glass-card modal-card">
+      <button class="modal-close" data-close="#music-modal">&times;</button>
+      <div class="modal-body">
+        <span class="modal-icon">🎵</span>
+        <h3 class="modal-title">Our Anthem</h3>
+        <p class="modal-song-info"><strong>"Can't Help Falling in Love"</strong></p>
+        <div class="song-details">
+          <p class="lyrics-snippet">"Like a river flows surely to the sea<br>Darling so it goes<br>Some things are meant to be..."</p>
+          <p class="modal-text">Whenever I hear this song, it reminds me of you. The gentle rhythm, the promises of time, and the certainty that we are meant to walk this path together.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEART OVERLAY MODAL (From Memory Board) -->
+  <div id="heart-modal" class="modal-overlay">
+    <div class="glass-card modal-card">
+      <button class="modal-close" data-close="#heart-modal">&times;</button>
+      <div class="modal-body">
+        <span class="modal-icon">❤️</span>
+        <h3 class="modal-title">A Little Reminder</h3>
+        <div class="modal-text-content">
+          <p class="modal-text">Just in case you forgot today:</p>
+          <ul class="reminder-list">
+            <li>✨ You are incredibly smart and beautiful.</li>
+            <li>🌸 You make my bad days turn into good ones.</li>
+            <li>💫 You have the most magical laugh.</li>
+            <li>💖 I appreciate every little thing you do.</li>
+          </ul>
+          <p class="modal-text text-center italic">"I love you more than yesterday, but not as much as tomorrow."</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- INFINITY OVERLAY MODAL (From Memory Board) -->
+  <div id="infinity-modal" class="modal-overlay">
+    <div class="glass-card modal-card">
+      <button class="modal-close" data-close="#infinity-modal">&times;</button>
+      <div class="modal-body">
+        <span class="modal-icon">∞</span>
+        <h3 class="modal-title">Infinity & Beyond</h3>
+        <p class="modal-text">To me, the infinity symbol represents our shared future. A loop that never ends, winding through adventures, challenges, and countless happy days. I promise to stand by your side for all the chapters yet to be written.</p>
+        <div class="infinity-graphic">
+          <svg viewBox="0 0 100 50" class="infinity-svg">
+            <path d="M 20 25 C 20 10, 40 10, 50 25 C 60 40, 80 40, 80 25 C 80 10, 60 10, 50 25 C 40 40, 20 40, 20 25 Z" fill="none" stroke="currentColor" stroke-width="3"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECRET LETTER MODAL (Triggered upon password success) -->
+  <div id="letter-modal" class="modal-overlay secret-letter-modal">
+    <div class="glass-card modal-card letter-card">
+      <button class="modal-close" data-close="#letter-modal">&times;</button>
+      <div class="modal-body">
+        <div class="sparkles-container" id="modal-sparkles"></div>
+        <div class="letter-stamp">💌</div>
+        <h2 class="letter-title">My Secret Letter For You</h2>
+        <div class="letter-paper">
+          <!-- EDITABLE LOVE LETTER IN HTML -->
+          <!-- USER NOTE: Edit the text inside the div below to customize your secret love letter! -->
+          <div class="letter-content-text">
+            <p>My Dearest,</p>
+            <p>If you are reading this, it means you typed in our secret word. I wanted to write this letter somewhere safe, where only you can find it, to tell you how incredibly much you mean to me.</p>
+            <p>From the moment you came into my life, everything changed for the better. You brought a warmth and light that I didn't know I was missing. I find myself smiling at my phone when you text, and counting down the hours until I get to see you again.</p>
+            <p>I love the way your eyes sparkle when you get excited about something, the soft sound of your voice when you are sleepy, and the immense kindness you show to everyone around you. You make me feel safe, loved, and understood in a way no one else ever has.</p>
+            <p>Thank you for being my partner, my best friend, and my greatest adventure. I promise to support you, lift you up, and love you with everything I have. Through all the cosmic shifts and starry nights, you will always be my center.</p>
+            <p>With all my love, forever and always,</p>
+            <p class="letter-signature">Me ❤️</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX / IMAGE VIEWER -->
+  <div id="lightbox" class="lightbox-overlay">
+    <span class="lightbox-close" id="lightbox-close">&times;</span>
+    <img class="lightbox-content" id="lightbox-img" src="" alt="Viewed Photo" style="display: none;">
+    <video class="lightbox-content" id="lightbox-video" src="" controls loop playsinline style="display: none;"></video>
+    <div class="lightbox-caption" id="lightbox-caption"></div>
+  </div>
+
+  <!-- BACK TO TOP BUTTON -->
+  <button id="back-to-top" class="back-to-top-btn" title="Go to top">
+    <svg viewBox="0 0 24 24" width="24" height="24">
+      <path fill="currentColor" d="M7.41,15.41L12,10.83l4.59,4.58L18,14l-6,-6l-6,6L7.41,15.41z"/>
+    </svg>
+  </button>
+
+  <!-- JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>
