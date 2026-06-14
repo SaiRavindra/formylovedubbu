@@ -13,23 +13,23 @@ const CONFIG = {
 // Data Arrays
 const TIMELINE_DATA = [
     {
-    date: "1-11-2020",
+    date: "1-11-2021",
     title: "Proposal Day ❤️",
     desc: "Dubbu aa rooju nenu na daaggara unna feeling ani kalipi edina kani unte dubbu tho leda only ni memories tho ani decide ani prospose chesa ammma cant forget it amma"
   },
   {
-    date: "30-03-2021",
+    date: "30-03-2022",
     title: "First Hug 🤗",
     desc: "first time amma oka body oka body kalliste edo teliyalli feeeling chuttu ni fragance and  aura best feeling for me always amma"
   },
 
   {
-    date: "03-05-2021",
+    date: "03-05-2022",
     title: "First Kiss 💋",
     desc: " Dubbbu ni lips ni chudame chala baga untayi enka ee rooju manam kisss dubbbbu assaalu aroju i was unable to talk amma ni sweetness na body antha poyindi amma"
   },
   {
-    date: "1-06-2021",
+    date: "1-06-2022",
     title: "Ice Cream Date 🍦",
     desc: "Dubbu nenu munde ice cream tinne vanni edo ala unda that day ... nitho tinnaa abbaaa chinna chinna things amma   nitho cheste chalu chala special and memorable "
   }
@@ -985,7 +985,7 @@ document.addEventListener('click', (e) => {
    DYNAMIC RELATIONSHIP COUNTER
    ========================================================================== */
 function initRelationshipCounter() {
-  const startDate = new Date('2020-11-01T00:00:00');
+  const startDate = new Date('2021-11-01T00:00:00');
   
   const daysEl = document.getElementById('counter-days');
   const hoursEl = document.getElementById('counter-hours');
