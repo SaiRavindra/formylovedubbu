@@ -820,7 +820,7 @@ function initScrollEffects() {
           state.finalTyped = true;
           typeWriter('typewriter-final-1', 'Thank you for every memory.', CONFIG.typingSpeed, () => {
             setTimeout(() => {
-              typeWriter('typewriter-final-2', 'This is only Chapter 1.', CONFIG.typingSpeed);
+              typeWriter('typewriter-final-2', '', CONFIG.typingSpeed);
               spawnHearts(20);
             }, 800);
           });
@@ -1018,45 +1018,8 @@ function initRelationshipCounter() {
 /* ==========================================================================
    SECTION 11 — THE LAST LETTER 💜
    ========================================================================== */
-const LAST_LETTER_TEXT = `Sorry.
-
-Tappu antha naa valle ani anipisthundi. Naa mistakes valla nee life ila ayindemo ani nenu chala sarlu alochisthanu.
-
-Nijam cheppali ante, nenu emi chesina konni vishayalu marchipincha lekapovachu. Nuvvu malli adhe nammakam pettukune la cheyalekapovachu. Adhi alochinchina prathi sari naaku chala baadha vesthundi.
-
-Nenu love lo perfect kaadhu amma. Nenu mistakes chesa. Kaani oka vishayam maatram nijam... naa prema lo lopalu unna, naa manasulo prema matram nijame.
-
-Nuvvu baadha padithe, edusthe, naaku kuda baadha vesthundi. Nuvvu okay ga levu ani teliste, naa manasu kuda prashanthanga undadhu.
-
-Nenu konni sarlu "Inka entha sepu call lo untam?" ani adiganu. Adhi maatladalani lekapovadam kaadhu. Konni sarlu ekkuva alochinchi nuvvu malli baadha padakudadhu ani anipinchi adiganu.
-
-Nenu ninnu chala preminchanu amma.
-
-Nuvvu okasari annavu – "Evaru naaku prema sariga ivvaledu" ani.
-
-Nenu maatram, evaru ivvaledu ani nuvvu anukokudadhu ani try chesa. Endhukante ee vishayalu nuvvu andhariki cheppaledhu... naaku cheppavu.
-
-Kaani nenu nee manasuki kavalsina antha comfort ivvalekapoyanu ani anipisthundi. Adhi naa biggest regret.
-
-Nee antha hardworking person ni, nee antha loving nature ni, nee antha care chese manishini nenu ekkada chudaledu amma.
-
-Assalu God ane vadu unte, nee kashtaniki, nee manchi manasuki, nee prema ki tappakunda oka andamaina ending rasuntadu ani nenu nammutanu.
-
-Appati varaku oka request...
-
-Hope ni vadulukoku.
-
-Nee health ni jagrathaga chusuko.
-
-Nee meedha konchem prema pettu.
-
-Endhukante 18-12-2004 roju ee prapancham ki chala manchi manasu vachindi.
-
-And aa manasu navvuthu undali.
-
-Sorry amma.
-
-Idhe naa last sorry. 💜`;
+const LAST_LETTER_TEXT = `tappu antha na valle navalane amma ni life ela unddadam kuda navalane i am really sorryy nenu emi chesina i cant make u recover or make u trust me again ....i lost my life .....but i am really saying i am bad at love but i have heart i feel guilty cry die everytime u feel bad or cry ......... nenu eveningnkuda call entha sepu ani adiga bcz the more we talk the more u think about things in mind and u cryyyy....... i really loved you a lot but nuvvu annavu evaru nikii love sariga evaledu ani nenu try chesa amma evaru levaledu annadu but valla evariki nuvvu ee matter chepaledu naki chepavu .....but i couldnot make it .................... but ni antha hardworking loving nature nenu ekada chudaledu ammaa.......if assalu god unte ............ni life loki  success ki  end unnadduuu............until then dont looose hopeeee...18-12-2004 god made a mistake please take care of health..........i am realy sorrryyy...ede na last sorry amma
+ 💜`;
 
 function initLastLetter() {
   const triggerBtn = document.getElementById('trigger-last-letter-btn');
